@@ -35,3 +35,8 @@ body {
 ::selection {
   background: var(--color-highlight);
 }
+
+/* So the sticky navbar doesn't cover section titles when you jump to them */
+section[id] {
+  scroll-margin-top: 4rem;
+}

@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Fraunces, Inter, Caveat } from "next/font/google";
 import "./globals.css";
+import Navbar from "@/components/layout/Navbar";
+import MotionProvider from "@/components/ui/MotionProvider";
 
 const fraunces = Fraunces({
   subsets: ["latin"],
@@ -36,7 +38,18 @@ export default function RootLayout({
       lang="en"
       className={`${fraunces.variable} ${inter.variable} ${caveat.variable}`}
     >
-      <body className="antialiased">{children}</body>
+      <body className="antialiased">
+        <a
+          href="#main"
+          className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[60] focus:rounded focus:bg-ink focus:px-4 focus:py-2 focus:text-paper"
+        >
+          Skip to content
+        </a>
+        <MotionProvider>
+          <Navbar />
+          {children}
+        </MotionProvider>
+      </body>
     </html>
   );
 }
