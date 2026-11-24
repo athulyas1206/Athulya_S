@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Fraunces, Inter, Caveat } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
+import Footer from "@/components/layout/Footer";
 import MotionProvider from "@/components/ui/MotionProvider";
 
 const fraunces = Fraunces({
@@ -23,9 +24,8 @@ const caveat = Caveat({
 });
 
 export const metadata: Metadata = {
-  title: "Athulya",
-  description:
-    "AI & Data Science graduate. Projects, notes, and things I'm learning.",
+  title: { default: "Athulya", template: "%s · Athulya" },
+  description: "AI & Data Science graduate. Projects, notes, and things I'm learning.",
 };
 
 export default function RootLayout({
@@ -48,6 +48,7 @@ export default function RootLayout({
         <MotionProvider>
           <Navbar />
           {children}
+          <Footer />
         </MotionProvider>
       </body>
     </html>

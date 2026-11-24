@@ -17,6 +17,10 @@ export const site = {
       "I'm an AI & Data Science graduate who enjoys figuring out how things work, building things, and exploring where AI can take me.",
   },
 
+  footer: {
+    closing: "TODO: a small personal closing line",
+  },
+
   about: {
     heading: "A little about me",
     note: "the short version",
