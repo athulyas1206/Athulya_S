@@ -8,7 +8,7 @@ export const site = {
   photo: {
     src: null as string | null,
     alt: "TODO: describe your photo in a few words",
-    caption: "TODO: a short caption, like a note you'd write under a print",
+    caption: "Somewhere between curiosity and code. ✨",
   },
 
   hero: {
@@ -22,31 +22,34 @@ export const site = {
   },
 
   about: {
-    heading: "A little about me",
-    note: "the short version",
-    blocks: [
-      {
-        label: "How it started",
-        text: "TODO: what pulled you towards AI and data science? Rough and messy is fine.",
-      },
-      {
-        label: "What I enjoy",
-        text: "TODO: what do you enjoy learning or building? (generative AI, backend, ML, practical projects?)",
-      },
-      {
-        label: "Lately",
-        text: "TODO: what are you exploring right now?",
-      },
-    ],
-    // Small personal details. Only add real ones.
-    details: ["TODO: a small real detail about you"],
-  },
+  heading: "A little about me",
+  note: "the short version",
+  blocks: [
+    {
+      label: "How it started",
+      text: "Coming from a biology background, I started my journey in AI & Data Science with little knowledge of what computer science had to offer. I was nervous at first, but my love for puzzles and problem-solving gradually turned into a passion for coding.",
+    },
+    {
+      label: "What I enjoy",
+      text: "I enjoy coding, building things, experimenting with new technologies, and exploring how AI can turn ideas into something useful.",
+    },
+    {
+      label: "Lately",
+      text: "Currently exploring Generative AI, building projects, and learning how to create practical AI-powered applications.",
+    },
+  ],
+  details: [
+    "Biology background, tech journey",
+    "Puzzle & problem-solving enthusiast",
+    "Always experimenting and building",
+  ],
+},
 
   contact: {
-    email: "TODO: your email",
-    phone: "TODO: your phone",
-    linkedin: "TODO: your LinkedIn URL",
-    github: "TODO: your GitHub URL",
+    email: "athulyas1206@gmail.com",
+    phone: "8848248435",
+    linkedin: "https://www.linkedin.com/in/athulyasofficial/",
+    github: "https://github.com/athulyas1206",
   },
 
   nav: [
