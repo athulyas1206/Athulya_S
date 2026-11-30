@@ -59,7 +59,6 @@ export const site = {
     { label: "Experience", href: "/#experience" },
     { label: "Projects", href: "/#projects" },
     { label: "Research", href: "/#research" },
-    { label: "Journal", href: "/#journal" },
     { label: "Contact", href: "/#contact" },
   ],
 };

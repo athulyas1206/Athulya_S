@@ -1,14 +1,87 @@
 ---
-title: "TODO: Project three name"
-summary: "TODO: one or two sentences."
-cover: ""
-category: "TODO category A"
-tags: ["TODO"]
-tech: ["TODO tech"]
+title: "Prompt2Play: From Your Prompt to a Playable Story Video"
+summary: "An AI-powered application that transforms text prompts into illustrated, narrated story videos. It combines LLM-based story generation, AI image generation, text-to-speech, and video processing into an interactive storybook experience."
+cover: "/images/projects/prompt1.png"
+category: "Generative AI"
+tags: ["Generative AI", "LLMs", "Text-to-Speech", "AI Image Generation", "Story Generation"]
+tech: ["Python", "Gradio", "LangChain", "Groq", "LLaMA", "Stable Diffusion", "Hugging Face", "Google TTS", "MoviePy"]
+github: "https://github.com/athulyas1206/Prompt2Play"
+demo: ""
 featured: true
 order: 3
-related: ["project-one"]
+screenshots: [{src:"/images/projects/prompt1.png"},{src:"/images/projects/prompt2.png"}]
+related: []
 ---
 
 ## Overview
-TODO: write about this project.
+
+Prompt2Play is an AI-powered story generation application that transforms user prompts into illustrated and narrated story videos. It combines large language models, image generation, text-to-speech, and video processing to create an animated-style storybook experience.
+
+Users provide a prompt, and the application generates a story, creates illustrations for its scenes, produces narration, and combines the generated content into a video.
+
+## Problem statement
+
+Creating illustrated and narrated stories typically requires writing a story, designing or sourcing illustrations, recording narration, and editing everything into a video. This process can be time-consuming and requires multiple tools and creative skills.
+
+Prompt2Play explores how generative AI can automate much of this process and make story creation more accessible.
+
+## Motivation
+
+I wanted to experiment with different Generative AI technologies and see how multiple AI components could work together in a single application. I was also interested in building something creative and interactive rather than just a chatbot that responds with text.
+
+## Objectives
+
+- Generate original stories from user-provided prompts.
+- Divide stories into scenes suitable for visual storytelling.
+- Generate AI illustrations for individual scenes.
+- Convert story text into narration using Text-to-Speech.
+- Combine illustrations and narration into a complete story video.
+- Provide an interactive interface for users to generate stories.
+
+## Technical approach
+
+The application uses Groq with a LLaMA model to generate stories from user prompts. LangChain helps orchestrate the workflow and organize the generated story into individual scenes.
+
+Each scene is passed to Stable Diffusion through Hugging Face to generate a corresponding illustration. Google Text-to-Speech converts the story into audio narration, and MoviePy combines the scene images and audio into a video.
+
+Gradio provides the interactive interface through which users submit prompts and generate their stories.
+
+## Architecture
+
+User Prompt
+→ LLM Story Generation (Groq + LLaMA)
+→ Story Segmentation (LangChain)
+→ Scene Illustration Generation (Stable Diffusion)
+→ Narration Generation (Google TTS)
+→ Video Assembly (MoviePy)
+→ Illustrated Story Video
+
+## Implementation details
+
+- Integrated Groq-hosted LLaMA model for story generation.
+- Used LangChain to organize the AI workflow and segment stories into scenes.
+- Generated scene illustrations using Stable Diffusion through Hugging Face.
+- Converted story text into narration using Google Text-to-Speech.
+- Used MoviePy to combine generated images and audio into video stories.
+- Built an interactive Gradio interface for prompt submission and story generation.
+- Developed and tested the application in Google Colab.
+
+## Challenges and solutions
+
+- **Coordinating multiple AI components:** Organized story generation, scene segmentation, image generation, narration, and video assembly into a sequential workflow.
+- **Connecting text with visuals:** Segmented generated stories into scenes and used scene-specific prompts to generate relevant illustrations.
+- **Combining different media formats:** Used MoviePy to bring generated images and narration together into a single video output.
+- **Building an accessible interface:** Used Gradio to provide an interactive interface without requiring users to interact directly with the underlying code.
+
+## Results and evaluation
+
+- Built an end-to-end AI-powered story generation application.
+- Generated original stories from user-provided prompts.
+- Created AI-generated illustrations for story scenes.
+- Generated narration using Text-to-Speech.
+- Combined visual and audio content into story videos.
+- Provided an interactive application through Gradio.
+
+## What I learned
+
+This project helped me understand how multiple Generative AI components can be connected to build an end-to-end application. I gained hands-on experience with LLM integration, prompt-based image generation, text-to-speech, workflow orchestration, and multimedia processing. It also taught me that building an AI application involves more than using a single model—it requires coordinating multiple components into a workflow that works together.

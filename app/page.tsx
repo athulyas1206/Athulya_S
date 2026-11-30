@@ -20,7 +20,6 @@ export default function Home() {
       <Experience />
       <FeaturedProjects projects={featured} />
       <Research />
-      <JournalPreview entries={latest} />
       <Contact />
     </main>
   );
