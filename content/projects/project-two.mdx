@@ -1,14 +1,67 @@
 ---
-title: "TODO: Project two name"
-summary: "TODO: one or two sentences."
-cover: ""
-category: "TODO category B"
-tags: ["TODO"]
-tech: ["TODO tech"]
+title: "Mudragyaan: Real-Time Bharatanatyam Mudra Recognition System"
+summary: "A computer vision system that recognizes Bharatanatyam hand gestures in real time using a CNN-based model. The project explores how AI can help interpret traditional dance gestures through hand detection and image classification."
+cover: "/images/projects/simhamukha.png"
+category: "Computer Vision"
+tags: ["Computer Vision", "Deep Learning", "Gesture Recognition", "Bharatanatyam", "CNN"]
+tech: ["Python", "TensorFlow", "Keras", "OpenCV", "CVZone", "NumPy", "Scikit-learn"]
+github: "https://github.com/athulyas1206/MudraGyan"
+demo: ""
 featured: true
 order: 2
-related: ["project-one"]
+screenshots: [{ src: "/images/projects/trisula.png", alt: "trisula image"}]
+related: []
 ---
 
 ## Overview
-TODO: write about this project.
+
+MudraGyan is a real-time Bharatanatyam mudra recognition system that uses computer vision and deep learning to recognize hand gestures. It combines hand detection and CNN-based image classification to identify mudras from a live camera feed.
+
+## Problem statement
+
+Bharatanatyam uses a rich vocabulary of hand gestures (mudras) to communicate emotions, stories, and meaning. Recognizing these gestures computationally can be challenging due to variations in hand positioning, orientation, lighting, and movement.
+
+## Motivation
+
+I wanted to explore how computer vision and deep learning could be applied to something culturally meaningful. This project gave me an opportunity to combine AI with classical Indian dance and experiment with real-time gesture recognition.
+
+## Objectives
+
+- Recognize Bharatanatyam mudras from hand gestures.
+- Develop a real-time recognition system using a camera.
+- Explore CNN-based image classification for gesture recognition.
+- Connect AI technology with traditional Indian art and culture.
+
+## Technical approach
+
+The system uses OpenCV and CVZone for hand detection and image processing. Hand gesture images are collected and prepared for training, with data augmentation used to improve the dataset's variability.
+
+A CNN model is trained using TensorFlow/Keras to classify the mudra images. The trained model is then integrated into a real-time pipeline that detects the hand, processes the input, and predicts the corresponding mudra.
+
+## Architecture
+
+Camera Input → Hand Detection → Image Preprocessing → CNN Model → Mudra Prediction → Real-Time Output
+
+## Implementation details
+
+- Hand detection and image processing using OpenCV and CVZone.
+- Dataset preparation and augmentation to support model training.
+- CNN model development using TensorFlow/Keras.
+- Model evaluation and testing.
+- Integration of the trained model into a real-time camera-based recognition system.
+
+## Challenges and solutions
+
+- **Variations in hand gestures:** Prepared and augmented image data to introduce variations during training.
+- **Real-time recognition:** Integrated hand detection and model prediction into a camera-based pipeline.
+- **Model performance:** Evaluated the trained model and tested its predictions in real-time scenarios.
+
+## Results and evaluation
+
+- Dataset consisting of approximately 2,500 images.
+- Achieved approximately 84% accuracy in real-time recognition.
+- Presented at ICTEST-2026 on July 16, 2026, under the AI, ML & DS track.
+
+## What I learned
+
+This project helped me understand the practical challenges of computer vision beyond training a model. I gained experience with image preprocessing, data augmentation, CNNs, model evaluation, and integrating a trained model into a real-time application. It also showed me how AI can be used to explore and preserve cultural art forms.

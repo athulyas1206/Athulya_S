@@ -1,45 +1,81 @@
 ---
-title: "TODO: Project one name"
-summary: "TODO: one or two sentences on what this project does."
-cover: ""
-category: "TODO category A"
-tags: ["TODO"]
-tech: ["TODO tech"]
+title: "COGNI-DECODE: fMRI-to-Image Reconstruction"
+summary: "An AI research project exploring how visual information captured through brain activity can be decoded and reconstructed into images using machine learning and a VAE-based pipeline."
+cover: "/images/projects/cogni-decode.png"
+category: "AI Research"
+tags: ["Deep Learning", "Neuroscience", "fMRI", "Image Reconstruction", "Neural Decoding", "VAE"]
+tech: ["Python", "PyTorch", "Machine Learning", "VIM-1 Dataset", "Google Colab"]
 github: ""
 demo: ""
 featured: true
 order: 1
 screenshots: []
-related: ["project-two", "project-three"]
+related: [""]
 ---
 
 ## Overview
-TODO: what is this project?
+
+COGNI-DECODE is an fMRI-to-image reconstruction project that explores how visual information represented in brain activity can be decoded and reconstructed into images using machine learning.
+
+Using fMRI data from the VIM-1 dataset, the project maps brain activity patterns to a visual representation that can be used to reconstruct images through a VAE-based pipeline.
 
 ## Problem statement
-TODO: what problem were you trying to solve?
+
+When a person looks at an image, the brain processes visual information and produces patterns of neural activity. Understanding how these patterns relate to the images being viewed is a challenging problem in neuroscience and machine learning.
+
+The project explores whether patterns of brain activity captured through fMRI can be used to reconstruct visual information and approximate the images a person sees.
 
 ## Motivation
-TODO: why did you want to build it?
+
+I was fascinated by the idea that brain activity could contain information about what someone is seeing, and that machine learning could help decode it. I wanted to explore the intersection of AI, neuroscience, and computer vision through an experimental image reconstruction project.
 
 ## Objectives
-- TODO: objective one
-- TODO: objective two
+
+- Explore the relationship between brain activity and visual information.
+- Use fMRI data to decode visual representations.
+- Develop a machine learning pipeline for image reconstruction.
+- Experiment with mapping neural signals into a visual representation space.
+- Explore the intersection of neuroscience and artificial intelligence.
 
 ## Technical approach
-TODO: how did you approach it?
+
+The project uses the VIM-1 dataset, focusing on Subject 1. The fMRI data is preprocessed to retain usable voxel information and prepare it for model training.
+
+A machine learning mapping component learns the relationship between brain activity patterns and visual representations. The learned representations are then passed through a VAE-based reconstruction pipeline to generate images.
 
 ## Architecture
-TODO: describe the architecture, or add a diagram image.
+
+fMRI Data (VIM-1)
+→ Data Preprocessing & Voxel Selection
+→ Neural Activity Mapping
+→ VAE-Based Image Reconstruction
+→ Reconstructed Image
 
 ## Implementation details
-TODO: the interesting parts of how it works.
+
+- Worked with fMRI data from Subject 1 of the VIM-1 dataset.
+- Preprocessed the data and selected 22,733 clean voxels.
+- Prepared training and validation data for the reconstruction pipeline.
+- Developed a mapping stage to connect neural activity patterns with visual representations.
+- Used a VAE-based encoder-decoder reconstruction pipeline.
+- Experimented with model training and reconstruction using Google Colab and GPU resources.
 
 ## Challenges and solutions
-TODO: what went wrong, and how did you fix it?
+
+- **High-dimensional brain data:** Worked with high-dimensional fMRI voxel data and preprocessing to identify usable voxel information.
+- **Mapping brain activity to visual representations:** Explored a machine learning mapping stage to learn the relationship between neural signals and visual features.
+- **Image reconstruction:** Integrated the learned mapping with a VAE-based pipeline to generate reconstructed images from neural activity.
+- **Computational requirements:** Used Google Colab GPU resources to support model experimentation and training.
 
 ## Results and evaluation
-TODO: only real results.
+
+- Worked with the VIM-1 dataset using Subject 1.
+- Prepared 22,733 clean voxels for the reconstruction pipeline.
+- Training data shape: 1,750 × 25,915.
+- Validation data shape: 120 × 25,915.
+- Received First Prize at PRAKALP for the project.
+- Research paper accepted at **IRIS 2027 – International Research Conference on Computer Vision, IIT Madras**.
 
 ## What I learned
-TODO: in your own words.
+
+This project introduced me to the challenges of working with neuroscience data and applying machine learning to problems beyond conventional image classification. I learned about fMRI data preprocessing, voxel-based representations, neural mapping, image reconstruction, and the challenges involved in translating brain activity into visual information. It also gave me an opportunity to explore research, experimentation, and the intersection of AI and neuroscience.

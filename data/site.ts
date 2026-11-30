@@ -6,7 +6,7 @@ export const site = {
   // Put your photo in public/images/me/ and change src to
   // "/images/me/your-file-name.jpg". Leave it as null to show a placeholder.
   photo: {
-    src: null as string | null,
+    src: "images/me/me.jpeg",
     alt: "TODO: describe your photo in a few words",
     caption: "Somewhere between curiosity and code. ✨",
   },
