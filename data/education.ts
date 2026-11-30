@@ -10,24 +10,24 @@ export type EducationItem = {
 // Oldest first. Delete or add entries as needed.
 export const education: EducationItem[] = [
   {
-    institution: "TODO: School name",
-    qualification: "TODO: what you studied / level",
-    years: "TODO: years",
+    institution: "Kendriya Vidyalya Port Trust Cochin",
+    qualification: "10th Standard",
+    years: "2020",
     description: "TODO: one or two lines about this time.",
     achievements: [],
     // photo: { src: "/images/education/school.jpg", alt: "TODO: describe the photo" },
   },
   {
-    institution: "TODO: Next institution (delete this block if not needed)",
-    qualification: "TODO: qualification",
-    years: "TODO: years",
+    institution: "Kendriya Vidyalya Port Trust Cochin",
+    qualification: "12th Standard",
+    years: "2022",
     description: "TODO: one or two lines.",
     achievements: [],
   },
   {
-    institution: "TODO: College / University name",
-    qualification: "TODO: your degree (AI & Data Science)",
-    years: "TODO: years",
+    institution: "Muthoot Institute of Technology & Science",
+    qualification: "B.Tech in AI & Data Science",
+    years: "2022-2026",
     description: "TODO: one or two lines.",
     achievements: ["TODO: only add real achievements, or delete this line"],
   },
