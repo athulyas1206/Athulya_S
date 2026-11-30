@@ -53,7 +53,7 @@ export default function Footer() {
 
       <Container className="mt-10">
         <p className="text-xs text-ink-soft">
-          © {new Date().getFullYear()} {site.name}. All rights reserved.
+          © 2026 {site.name}. All rights reserved.
         </p>
       </Container>
     </footer>
